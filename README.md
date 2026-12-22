@@ -2,16 +2,18 @@
 
 **Fly planes and helicopters with W/S for pitch and Shift/Ctrl for throttle.** Get out and your usual walking and driving controls come back automatically.
 
-**[Download PilotKeys 1.0.0 for Windows x64](https://github.com/TheRealDonJohn69/PilotKeys/releases/download/v1.0.0/PilotKeys-1.0.0-Windows-x64.zip)** · [Release notes and checksum](https://github.com/TheRealDonJohn69/PilotKeys/releases/latest) · [Report a problem](https://github.com/TheRealDonJohn69/PilotKeys/issues/new)
+**[Download PilotKeys 1.0.2 for Windows x64](https://github.com/TheRealDonJohn69/PilotKeys/releases/download/v1.0.2/PilotKeys-1.0.2-Windows-x64.zip)** · [Release notes and checksum](https://github.com/TheRealDonJohn69/PilotKeys/releases/latest) · [Report a problem](https://github.com/TheRealDonJohn69/PilotKeys/issues/new)
+
+**New in 1.0.2** — PilotKeys uses the game’s driver query to recognize alternate pilot positions and avoid repeated memory checks that caused stuttering on foot.
 
 ![PilotKeys flight controls. W pitches forward, S pitches back, Shift increases throttle and Ctrl brakes or descends.](controls.png)
 
 ## Install
 
-For **GTA VI story mode** on Windows x64. This release targets game build **1.0.2.1**, [VODKA 0.8.1](https://github.com/skuza-oss/vodka/releases/tag/v0.8.1) and [ViceHook 0.20.0](https://github.com/0x000NULL/vicehook/releases/tag/v0.20.0). Use a working ViceHook installation with native mods, keyboard input and Keyboard Driving enabled.
+For **GTA VI story mode** on Windows x64. This release targets game build **1.0.2.1**, VODKA [0.8.1](https://github.com/skuza-oss/vodka/releases/tag/v0.8.1) or [0.9.0](https://github.com/skuza-oss/vodka/releases/tag/v0.9.0), and [ViceHook 0.20.0](https://github.com/0x000NULL/vicehook/releases/tag/v0.20.0). Use a working ViceHook installation with native mods, keyboard input and Keyboard Driving enabled.
 
 1. Close the game and extract the **Windows x64 ZIP** linked above. Keep a copy of your existing `bindings.ini` before first use.
-2. Copy **PilotKeys.asi** into VODKA’s `mods` folder next to `ViceHook.dll`. Keep your existing loader.
+2. Copy **PilotKeys.asi** into VODKA’s `mods` folder next to `ViceHook.dll`. Replace the old plugin if you’re updating and move any disabled copy out of this folder. Keep your existing loader.
 3. Launch the game normally and take the pilot seat. Allow about half a second for VODKA to pick up the switch.
 
 The GitHub-generated source archives contain the project page and artwork. The Windows ZIP contains the playable plugin.
