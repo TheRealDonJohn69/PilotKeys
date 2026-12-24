@@ -29,6 +29,11 @@ The GitHub-generated source archives contain the project page and artwork. The W
 
 Roll, yaw and landing gear keep their bindings. The switch is automatic and applies only to the pilot. Passengers use the normal layout. Shift uses the aircraft’s normal throttle.
 
+With the default VODKA bindings, two in-flight prompts can be misleading.
+
+- **Turn off the radio** — Hold **Left Arrow** to open the radio wheel, press **Enter** for Radio Off, then release **Left Arrow**. **Shift** still controls throttle.
+- **Spray the field** — When the mission asks for **Q**, use **Space** over the field to spray. **Q** still turns the aircraft left.
+
 ## How it works
 
 VODKA shares the forward and backward keys with aircraft throttle. PilotKeys temporarily swaps four entries in the active `bindings.ini` and uses VODKA’s built-in live reload. It restores them when you leave the pilot seat. Wait until you are on foot before editing key bindings or uninstalling.
