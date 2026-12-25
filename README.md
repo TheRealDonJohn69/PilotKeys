@@ -2,19 +2,21 @@
 
 **Fly planes and helicopters with W/S for pitch and Shift/Ctrl for throttle.** Get out and your usual walking and driving controls come back automatically.
 
-**[Download PilotKeys 1.0.2 for Windows x64](https://github.com/TheRealDonJohn69/PilotKeys/releases/download/v1.0.2/PilotKeys-1.0.2-Windows-x64.zip)** · [Release notes and checksum](https://github.com/TheRealDonJohn69/PilotKeys/releases/latest) · [Report a problem](https://github.com/TheRealDonJohn69/PilotKeys/issues/new)
+**[Download PilotKeys 1.0.3 for Windows x64](https://github.com/TheRealDonJohn69/PilotKeys/releases/download/v1.0.3/PilotKeys-1.0.3-Windows-x64.zip)** · [Release notes and checksum](https://github.com/TheRealDonJohn69/PilotKeys/releases/latest) · [Report a problem](https://github.com/TheRealDonJohn69/PilotKeys/issues/new)
 
-**New in 1.0.2** — PilotKeys uses the game’s driver query to recognize alternate pilot positions and avoid repeated memory checks that caused stuttering on foot.
+**New in 1.0.3** — The same plugin now recognizes VODKA Continued (`vodka-continued.exe`) and original VODKA (`vodka.exe`). Keep the original file names. Your flight controls stay the same.
 
 ![PilotKeys flight controls. W pitches forward, S pitches back, Shift increases throttle and Ctrl brakes or descends.](controls.png)
 
 ## Install
 
-For **GTA VI story mode** on Windows x64. This release targets game build **1.0.2.1**, VODKA [0.8.1](https://github.com/skuza-oss/vodka/releases/tag/v0.8.1) or [0.9.0](https://github.com/skuza-oss/vodka/releases/tag/v0.9.0), and [ViceHook 0.20.0](https://github.com/0x000NULL/vicehook/releases/tag/v0.20.0). Use a working ViceHook installation with native mods, keyboard input and Keyboard Driving enabled.
+For **GTA VI story mode, build 1.0.2.1**, on Windows x64. Use [VODKA Continued](https://git.gtahub.st/ClemEsBot1/vodka-continued/releases) or original VODKA with a working [ViceHook](https://github.com/0x000NULL/vicehook/releases) installation. Enable native mods, keyboard input and **Keyboard Driving**.
 
 1. Close the game and extract the **Windows x64 ZIP** linked above. Keep a copy of your existing `bindings.ini` before first use.
-2. Copy **PilotKeys.asi** into VODKA’s `mods` folder next to `ViceHook.dll`. Replace the old plugin if you’re updating and move any disabled copy out of this folder. Keep your existing loader.
+2. Copy **PilotKeys.asi** into the `mods` folder beside `ViceHook.dll` in the installation you play. Replace the old plugin and move any disabled copy out of that folder. Keep your existing loader.
 3. Launch the game normally and take the pilot seat. Allow about half a second for VODKA to pick up the switch.
+
+If you use both versions, install the plugin in each `mods` folder. Each launcher can point to its own `bindings.ini`. You can check which copy loaded by looking for `[PilotKeys] Ready for helicopters and planes. Version 1.0.3.` in that installation’s `mods\ViceHook.log`.
 
 The GitHub-generated source archives contain the project page and artwork. The Windows ZIP contains the playable plugin.
 
@@ -36,9 +38,11 @@ With the default VODKA bindings, two in-flight prompts can be misleading.
 
 ## How it works
 
-VODKA shares the forward and backward keys with aircraft throttle. PilotKeys temporarily swaps four entries in the active `bindings.ini` and uses VODKA’s built-in live reload. It restores them when you leave the pilot seat. Wait until you are on foot before editing key bindings or uninstalling.
+PilotKeys uses the game’s driver query to recognize alternate pilot positions, keeping the stutter fix from 1.0.2. VODKA shares the forward and backward keys with aircraft throttle. PilotKeys temporarily swaps four entries in the active `bindings.ini` and uses VODKA’s built-in live reload. It restores them when you leave the pilot seat. Wait until you are on foot before editing key bindings or uninstalling.
 
-PilotKeys uses the launcher's configured local INI file or VODKA's standard bindings locations. The four settings below must be present with their default values. A conflicting W/S assignment, a custom layout for these keys or disabled keyboard driving can prevent the switch. If nothing changes, check `mods\ViceHook.log` for `[PilotKeys]` and make sure the file is writable.
+PilotKeys uses the local INI file selected in the launcher. If no path is set, it checks the standard bindings locations. If a selected file is missing, PilotKeys stays inactive to protect your other layouts.
+
+If the controls don’t switch, check that the file is writable, the four entries below have their default values and no other action uses W or S. Leave **Force On-Foot** off while flying. If W/S also change engine power, disable extra keyboard throttle assistance in other mods.
 
 ## Uninstall and recovery
 
